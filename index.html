@@ -3,42 +3,40 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Сообщение</title>
+    <title>Запись на пробный урок</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
     <div class="container">
+        <!-- Первый белый блок с приветствием -->
         <div class="card">
-            Привет дорогой! Всё будет хорошо
-            <br>
-            בסוף הכל יסתדר בדרך הכי טובה
+            <p class="greeting-text">Привет дорогой! Всё будет хорошо</p>
+            <p class="greeting-text" dir="rtl">בסוף הכל יסתדר בדרך הכי טובה</p>
         </div>
-        <img src="pic1.jpeg" alt="Изображение" class="bottom-image">
+
+        <!-- Второй белый блок с формой -->
+        <div class="card">
+            <h2>Запись на пробный урок</h2>
+            <p>Оставьте контакты, и я свяжусь с вами в ближайшее время</p>
+
+            <form action="https://web3forms.com" method="POST" class="lesson-form">
+                <!-- Вставьте сюда ваш ключ из письма -->
+                <input type="hidden" name="access_key" value="ВАШ_ACCESS_KEY_ЗДЕСЬ">
+                
+                <input type="text" name="name" placeholder="Ваше имя" required>
+                <input type="tel" name="phone" placeholder="Телефон (WhatsApp / Telegram)" required>
+                <button type="submit">Записаться на урок</button>
+            </form>
+        </div>
+
+        <!-- Картинка снизу -->
+        <img src="pic1.jpeg" alt="Positive Thinking" class="bottom-image">
     </div>
 
+</body>
+</html>
 
-<div class="card">
-    <h2>Запись на пробный урок</h2>
-    <p>Оставьте контакты, и я свяжусь с вами в ближайшее время</p>
-<form action="https://api.web3forms.com/submit" method="POST">
-  <input type="hidden" name="access_key" value="cb5e49f1-d74e-4195-98b8-6ae3ecd677f8">
-  <input type="text" name="name" required>
-  <input type="email" name="email" required>
-  <textarea name="message" required></textarea>
-  <button type="submit">Submit</button>
-</form>
-    <form action="https://web3forms.com" method="POST" class="lesson-form">
-        <!-- Вставьте сюда ваш ключ из письма -->
-        <input type="hidden" name="access_key" value="ВАШ_ACCESS_KEY_ЗДЕСЬ">
-        
-        <input type="text" name="name" placeholder="Ваше имя" required>
-        <input type="tel" name="phone" placeholder="Телефон (WhatsApp / Telegram)" required>
-        <button type="submit">Записаться на урок</button>
-    </form>
-</div>
-
-    
 
 </body>
 </html>
