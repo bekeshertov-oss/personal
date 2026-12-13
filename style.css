@@ -38,3 +38,34 @@ body {
     border-radius: 12px; /* Скругление углов в едином стиле */
     box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
 }
+
+
+.lesson-form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin-top: 20px;
+}
+
+.lesson-form input {
+    padding: 12px 15px;
+    border: 1px solid #d1d5db;
+    border-radius: 8px;
+    font-size: 16px;
+}
+
+.lesson-form button {
+    padding: 14px;
+    background-color: #2563eb; /* Синяя кнопка */
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.lesson-form button:hover {
+    background-color: #1d4ed8;
+}
+
