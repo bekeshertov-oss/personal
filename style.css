@@ -69,3 +69,34 @@ body {
     background-color: #1d4ed8;
 }
 
+/* Шапка сайта */
+.site-header {
+    position: relative;
+    width: 100%;
+    border-radius: 12px;
+    overflow: hidden; /* скругляет углы картинки */
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+}
+
+.header-image {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+.header-text {
+    position: absolute;
+    left: 24px;              /* отступ от левого края */
+    top: 50%;
+    transform: translateY(-50%);
+    color: #ffffff;
+    font-size: 28px;
+    font-weight: 700;
+    text-shadow: 0 1px 4px rgba(0, 0, 0, 0.4); /* чтобы читалось на светлых участках */
+}
+
+/* Жирная надпись PCB Design */
+.title {
+    font-weight: 700;
+}
+
