@@ -20,14 +20,19 @@
             <h2>Запись на пробный урок</h2>
             <p>Оставьте контакты, и я свяжусь с вами в ближайшее время</p>
 
-          <form action="https://web3forms.com" method="POST" class="lesson-form">
-    <!-- Вставьте сюда ваш ключ из письма -->
+     <form id="lessonForm" method="POST" class="lesson-form">
     <input type="hidden" name="access_key" value="1d68b584-0d8b-44bf-ad7f-4f4f44bfba11">
     
     <input type="text" name="name" placeholder="Ваше имя" required>
     <input type="tel" name="phone" placeholder="Телефон (WhatsApp / Telegram)" required>
     <button type="submit">Записаться на урок</button>
 </form>
+
+<script>
+    const domain = 'api.' + 'web3forms.com';
+    document.getElementById('lessonForm').action = 'https://' + domain + '/submit';
+</script>
+
 
         </div>
 
