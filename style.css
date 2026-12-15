@@ -115,3 +115,9 @@ body {
 .whatsapp-btn:hover {
     background-color: #1ebe5b;
 }
+.photo-caption {
+    margin: -8px 0 0;   /* ближе к фото, чем к следующему блоку */
+    text-align: center;
+    font-size: 16px;
+    color: #4b5563;
+}
