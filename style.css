@@ -111,6 +111,21 @@ body {
     font-size: 16px;
     font-weight: 600;
 }
+.linkedin-btn {
+    display: block;
+    margin-top: 12px;
+    padding: 14px;
+    background-color: #0a66c2; /* синий цвет LinkedIn */
+    color: white;
+    text-decoration: none;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: 600;
+}
+
+.linkedin-btn:hover {
+    background-color: #004182;
+}
 
 .whatsapp-btn:hover {
     background-color: #1ebe5b;
